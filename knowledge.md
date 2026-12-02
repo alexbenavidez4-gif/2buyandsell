@@ -1,6 +1,6 @@
 # Monica Polo, REALTOR®, bilingual real estate agent
 
-> Bilingual (English/Spanish) real estate agent with Reliance Residential Realty serving San Antonio, Texas. Website: https://www.2buyandsell.com/. Phone: (210) 249-8331. Last updated 2026-11-24.
+> Bilingual (English/Spanish) real estate agent with Reliance Residential Realty serving San Antonio, Texas. Website: https://www.2buyandsell.com/. Phone: (210) 249-8331. Last updated 2026-12-02.
 
 ## Credentials
 - Texas real estate license #769628, licensed since 2021
@@ -66,6 +66,15 @@ Yes. Monica holds the Military and Veteran Housing Certification (MVHC). If you 
 ### How fast will Monica reply?
 Monica replies to new leads within 48 hours and aims for 24.
 
+### I'm behind on my mortgage. What are my options?
+Act early; you usually have more choices the sooner you talk to someone. Call your loan servicer and ask about a payment plan, a loan modification or forbearance. A free HUD-approved housing counselor can explain your options at no cost. If you decide you would rather sell, Monica can give you a free estimate of what your home could sell for, so you know how much equity you may have. This is general information, not legal advice. For legal questions, talk to a Texas attorney.
+
+### How does foreclosure work in Texas?
+In Texas, most foreclosure sales are held at the county courthouse on the first Tuesday of the month, after a notice of sale is posted and sent to the homeowner at least 21 days ahead. Rules and timelines can change, so check with your lender, a housing counselor or a Texas attorney about your own situation. A homeowner can often sell the home before the sale date, which may protect some of their equity and credit. Monica is not an attorney and does not give legal advice.
+
+### Can I buy a foreclosed home in San Antonio?
+Yes, but the kinds differ. Auction sales at the courthouse are usually cash only and often sold as is, without an inspection. Bank-owned (REO) homes and short sales are listed like regular homes and can be bought with a loan, though they can take longer and be sold as is. Ask Monica to check which kind a home is before you make an offer.
+
 ## Preguntas frecuentes (español)
 
 ### ¿Cuesta algo la evaluación?
@@ -115,6 +124,15 @@ Sí. Monica tiene la Certificación de Vivienda para Militares y Veteranos (MVHC
 
 ### ¿Qué tan rápido responde Monica?
 Monica responde a los nuevos contactos en un máximo de 48 horas y busca hacerlo en 24.
+
+### Estoy atrasado con mi hipoteca. ¿Qué opciones tengo?
+Actúa pronto; casi siempre tienes más opciones mientras antes hables con alguien. Llama a la empresa que cobra tu hipoteca y pregunta por un plan de pagos, una modificación del préstamo o una pausa de pagos (forbearance). Un consejero de vivienda aprobado por HUD puede explicarte tus opciones sin costo. Si prefieres vender, Monica puede darte un estimado gratis de lo que podría valer tu casa, para que sepas cuánto valor (equity) puedes tener. Esto es información general, no asesoría legal. Para preguntas legales, habla con un abogado de Texas.
+
+### ¿Cómo funciona la ejecución hipotecaria (foreclosure) en Texas?
+En Texas, la mayoría de las ventas por ejecución hipotecaria se hacen en el juzgado del condado el primer martes del mes, después de que se publica y se envía al dueño un aviso de venta con al menos 21 días de anticipación. Las reglas y los plazos pueden cambiar, así que consulta con tu prestamista, un consejero de vivienda o un abogado de Texas sobre tu situación. Muchas veces el dueño puede vender la casa antes de la fecha de la venta, lo que puede proteger parte del valor (equity) y del crédito. Monica no es abogada y no da asesoría legal.
+
+### ¿Puedo comprar una casa en ejecución hipotecaria en San Antonio?
+Sí, pero hay distintos tipos. Las ventas en subasta en el juzgado normalmente son solo en efectivo y muchas veces se venden tal como están, sin inspección. Las casas que son propiedad del banco (REO) y las ventas cortas (short sales) se anuncian como casas normales y se pueden comprar con préstamo, aunque pueden tardar más y venderse tal como están. Pídele a Monica que revise de qué tipo es una casa antes de hacer una oferta.
 
 ## Notices
 - Information About Brokerage Services (TREC): https://www.2buyandsell.com/docs/information-about-brokerage-services.pdf
