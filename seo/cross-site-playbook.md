@@ -1,5 +1,18 @@
 # Cross-site playbook (newest first; never delete)
 
+## 2026-12-30
+Still no change on any site can be shown to have moved rankings: each has at most one comparable measurement.
+
+### Lessons from the other sites
+- CalcProject: ran its pages' examples against the tools and found 6 wrong in 123. Re-check every fact and figure on area pages against its source. (Strong that errors existed; no ranking effect measured)
+- FuelHaulers: change sitemap and 'Last reviewed' dates only when a page really changed. (Strong that it was a problem there; no ranking effect measured)
+
+### Shared priorities to Jan 13
+1. Get waiting changes merged, then count results from the merge date.
+2. Improve thin or near-copy pages before adding new ones.
+3. Honest dates and checked facts ahead of the January core update.
+4. Add a second rank measurement, so changes can start to be judged.
+
 ## 2026-12-27
 Still no proven cause of any ranking change: only one measurement per site at most.
 
